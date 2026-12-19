@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use or reference this Streamable HTTP MCP server architecture, please cite below."
+title: "Zero-Dependency Streamable HTTP JSON-RPC 2.0 Model Context Protocol (MCP) & A2A Discovery Server in Go"
+type: software
+authors:
+  - family-names: "Al-Saeedi"
+    given-names: "Ibrahim Ali"
+    affiliation: "Al-Saeedi Soft & MedSoft Software"
+    website: "https://alsaeedisoft.com/ibrahim-alsaeedi/"
+repository-code: "https://github.com/ibali999/go-streamable-mcp-server"
+url: "https://alsaeedisoft.com/engineering/"
+license: MIT
+version: "2.0.0"
+date-released: "2026-12-19"
