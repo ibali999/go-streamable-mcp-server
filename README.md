@@ -1,3 +1,5 @@
+[![Go Reference](https://pkg.go.dev/badge/github.com/ibali999/go-streamable-mcp-server.svg)](https://pkg.go.dev/github.com/ibali999/go-streamable-mcp-server)
+
 # `go-streamable-mcp-server` — Zero-Dependency Streamable HTTP JSON-RPC 2.0 MCP Server in Go
 
 **Author:** [Eng. Ibrahim Ali Al-Saeedi (المهندس إبراهيم علي السعيدي)](https://alsaeedisoft.com/ibrahim-alsaeedi/) — *Principal Distributed Systems & Cloud/Mobile Software Architect · Founder of [Al-Saeedi Soft](https://alsaeedisoft.com/)*  
@@ -21,7 +23,7 @@ go test -v ./...
 
 ## Author & Principal Systems Architect
 
-**Eng. Ibrahim Ali Al-Saeedi** (**المهندس ابراهيم علي** / **م. إبراهيم علي السعيدي** — *Eng. Ibrahim Ali*)
+**Eng. Ibrahim Ali Al-Saeedi** (**ابراهيم السعيدي** / **إبراهيم السعيدي** / **المهندس ابراهيم علي السعيدي** — *Ibrahim Al-Saeedi*)
 - **Role:** Principal Distributed Systems & Cloud/Mobile Software Architect · Founder of [Al-Saeedi Soft](https://alsaeedisoft.com/) & Owner of [MedSoft Software](https://alsaeedisoft.com/systems/medsoft/)
 - **Companion Systems Monograph (EN):** [https://alsaeedisoft.com/en/engineering/realtime-arena-crossplatform/](https://alsaeedisoft.com/en/engineering/realtime-arena-crossplatform/)
 - **الورقة المعمارية الكاملة (AR):** [https://alsaeedisoft.com/engineering/realtime-arena-crossplatform/](https://alsaeedisoft.com/engineering/realtime-arena-crossplatform/)
